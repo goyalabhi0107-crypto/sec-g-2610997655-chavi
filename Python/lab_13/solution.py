@@ -41,8 +41,13 @@ while True:
 
     elif choice == "4":
         inventory.sort()
-        print("thank you for using  the inventory control system")
+        print("\n--- Sorted Inventory ---")
+        for item in inventory:
+            print("-", item)
+
+    elif choice == "5":
+        print("Thank you for using the inventory control system")
         break
+
     else:
-        print("invalid choice! please enter a valid number from 1 to 5.")
-    
+        print("Invalid choice! Please enter a valid number from 1 to 5.")
